@@ -2,9 +2,9 @@ import { suite } from "uvu";
 import * as assert from "uvu/assert";
 import * as v from "valibot";
 
-import { createEnv as createAstroEnv } from "./astro.js";
-import { createEnv, ValidationError } from "./index.js";
-import { createEnv as createNextEnv } from "./next.js";
+import { createEnv as createAstroEnv } from "./astro.ts";
+import { createEnv, ValidationError } from "./index.ts";
+import { createEnv as createNextEnv } from "./next.ts";
 
 function parse<TSchema extends v.GenericSchema>(
 	schema: TSchema,

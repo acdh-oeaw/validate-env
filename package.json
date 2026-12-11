@@ -28,7 +28,7 @@
 		"lint:check": "oxlint",
 		"lint:fix": "oxlint --fix",
 		"prepublishOnly": "run-s validate build",
-		"test": "uvu -r tsm",
+		"test": "uvu",
 		"types:check": "tsc --noEmit",
 		"validate": "run-p format:check lint:check types:check test"
 	},
@@ -42,7 +42,6 @@
 		"oxlint": "^1.94.0",
 		"oxlint-tsgolint": "^7.0.2007",
 		"tsdown": "^0.23.7",
-		"tsm": "^2.3.0",
 		"typescript": "^7.0.2",
 		"uvu": "^0.5.6",
 		"valibot": "^1.5.0"
