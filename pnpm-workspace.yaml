@@ -1,6 +1,8 @@
 allowBuilds:
-  esbuild: true
   lefthook: true
+
 engineStrict: true
+
 shellEmulator: true
+
 strictDepBuilds: true

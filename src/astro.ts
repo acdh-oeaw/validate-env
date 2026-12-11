@@ -5,7 +5,7 @@ import {
 	type Prefixed,
 	type Unprefixed,
 	ValidationError,
-} from "./index.js";
+} from "./index.ts";
 
 export function createEnv<
 	TPrefix extends "PUBLIC_",

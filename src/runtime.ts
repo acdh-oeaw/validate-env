@@ -1,4 +1,4 @@
-import { ValidationError } from "./index.js";
+import { ValidationError } from "./index.ts";
 
 type Input = Record<string, unknown>;
 
