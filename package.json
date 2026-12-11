@@ -18,22 +18,26 @@
 	],
 	"sideEffects": false,
 	"engines": {
-		"node": "^22 || ^24 || ^26"
+		"node": ">=22"
 	},
 	"devEngines": {
+		"packageManager": {
+			"name": "pnpm",
+			"version": "^12.29.0",
+			"onFail": "download"
+		},
 		"runtime": {
 			"name": "node",
-			"version": "^26",
+			"version": "26.x",
 			"onFail": "download"
 		}
 	},
-	"packageManager": "pnpm@12.21.0",
 	"scripts": {
 		"build": "tsdown",
 		"changeset:add": "changeset add",
 		"changeset:status": "changeset status --verbose",
 		"ci:release": "changeset publish",
-		"ci:version": "changeset version && oxfmt \"**/CHANGELOG.md\"",
+		"ci:version": "changeset version",
 		"format:check": "oxfmt --check",
 		"format:fix": "oxfmt",
 		"lint:check": "oxlint --type-aware",
